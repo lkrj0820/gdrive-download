@@ -1,4 +1,4 @@
-name: Download file from Google Drive 1
+name: Download file from Google Drive
 
 on:
   push:
